@@ -114,26 +114,20 @@ This workflow automatically distributes meetings fairly among team members while
 
 # 📁 Repository Structure
 
-```
-📂 Round-Robin-Scheduler
-│
+```text
+Round-Robin-Scheduler-using-Google-Calendar-Google-Meet/
 ├── README.md
-├── workflow.json
-├── screenshots/
-├── docs/
-└── assets/
+└── Round Robin Scheduler using Google Calendar & Google Meet.json
 ```
+
+This inventory reflects the files and folders currently present at the repository root. Import the named workflow export into your own n8n instance and configure credentials locally.
 
 ---
 
 # 👨‍💻 Author
 
-**Belio C. Sinangote**
+**Belio Sinangote**  
+AI Automation Specialist · n8n Workflow Developer
 
-- BS Information Technology Student
-- AI Automation Developer
-- n8n Workflow Builder
+[GitHub Profile](https://github.com/belioautomation) · [LinkedIn](https://www.linkedin.com/in/belio-sinangote-180375402/)
 
----
-
-⭐ If you found this project helpful, consider giving it a star!
